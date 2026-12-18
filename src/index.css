@@ -1,0 +1,15 @@
+
+.pangolin-regular {
+  font-family: "Pangolin", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+* {
+  font-family: "Roboto Condensed", sans-serif;
+  box-sizing: border-box;
+}
+html{
+  background-color: oklch(81.1% 0.111 293.571);
+}
